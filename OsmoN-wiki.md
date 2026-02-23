@@ -19,7 +19,7 @@ Tout ce qui dépend de la configuration serveur est indiqué avec des placeholde
 - Version Minecraft : `1.21.1`
 - Loader : `Fabric 0.18.4`
 - Modpack : `Basé sur Cobbleverse`
-- Discord : `https://discord.gg/yekqk23a`
+- Discord : https://discord.gg/yekqk23a
 
 > ✅ Astuce  
 > Mets cette page en favori, c’est ton hub de navigation.
