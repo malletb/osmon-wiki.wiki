@@ -5,7 +5,6 @@
 ## Résumé
 Bienvenue sur le wiki officiel du serveur **OsmoN**.  
 Ce guide t’aide à démarrer vite, progresser proprement, et éviter les erreurs classiques.  
-Tout ce qui dépend de la configuration serveur est indiqué avec des placeholders à remplacer.
 
 ## Mini sommaire
 - [Accès rapide](#acces-rapide)
