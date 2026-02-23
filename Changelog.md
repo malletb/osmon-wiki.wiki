@@ -45,7 +45,7 @@ Chaque mise à jour doit être datée et classée par impact joueur.
 - Vérifier commandes : <DETAILS>
 
 ### Pages wiki impactées
-- [NomPage](NomPage.md)
+- [NomPage](NomPage)
 ```
 
 ## Exemple de changelog
@@ -68,9 +68,9 @@ Chaque mise à jour doit être datée et classée par impact joueur.
 - Mettre à jour modpack `<VERSION_MODPACK>`.
 
 ### Pages wiki impactées
-- [Economie](Economie.md)
-- [Spawn-et-Hubs](Spawn-et-Hubs.md)
-- [Commandes](Commandes.md)
+- [Economie](Economie)
+- [Spawn-et-Hubs](Spawn-et-Hubs)
+- [Commandes](Commandes)
 
 ## FAQ rapide
 **Q : Où voir la dernière update ?**  
@@ -83,6 +83,6 @@ R : `<ROLE_AUTORISE_CHALOG>`.
 R : Oui, même les hotfix.
 
 ## Liens utiles
-- [Home](Home.md)
-- [Infos-Techniques](Infos-Techniques.md)
-- [Contribuer](Contribuer.md)
+- [Home](Home)
+- [Infos-Techniques](Infos-Techniques)
+- [Contribuer](Contribuer)

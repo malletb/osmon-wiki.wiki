@@ -70,12 +70,12 @@ Lis-la avant de lancer un gros projet.
 R : Vérifie la règle `<REGLE_PORTAIL_PERSO_NETHER>`.
 
 **Q : L’End a été reset, je fais quoi ?**  
-R : Consulte [Changelog](Changelog.md) et demande compensation si prévue.
+R : Consulte [Changelog](Changelog) et demande compensation si prévue.
 
 **Q : Je peux claim dans toutes les dimensions ?**  
 R : Selon `<REGLE_CLAIMS_DIMENSIONS>`.
 
 ## Liens utiles
-- [Spawn-et-Hubs](Spawn-et-Hubs.md)
-- [Regles](Regles.md)
-- [Depannage](Depannage.md)
+- [Spawn-et-Hubs](Spawn-et-Hubs)
+- [Regles](Regles)
+- [Depannage](Depannage)

@@ -76,6 +76,6 @@ R : Délai moyen `<DELAI_REPONSE_STAFF>`.
 R : Non, elles peuvent être reprises plus tard.
 
 ## Liens utiles
-- [Regles](Regles.md)
-- [Depannage](Depannage.md)
-- [Changelog](Changelog.md)
+- [Regles](Regles)
+- [Depannage](Depannage)
+- [Changelog](Changelog)

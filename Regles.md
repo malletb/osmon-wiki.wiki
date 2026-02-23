@@ -70,6 +70,6 @@ R : Oui/non selon `<REGLE_AFK_FARM>`.
 R : Oui, à tes risques. Les abus restent sous ta responsabilité selon `<REGLE_COOP_BASE>`.
 
 ## Liens utiles
-- [Contribuer](Contribuer.md)
-- [Shops-et-Echanges](Shops-et-Echanges.md)
-- [FAQ](FAQ.md)
+- [Contribuer](Contribuer)
+- [Shops-et-Echanges](Shops-et-Echanges)
+- [FAQ](FAQ)

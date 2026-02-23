@@ -5,7 +5,7 @@
 ## Résumé
 Cette page regroupe tout le nécessaire pour installer correctement le serveur moddé.  
 Tu y trouves les versions exactes, la méthode d’installation et les réglages perf.  
-Si ça plante, commence ici puis enchaîne avec [Depannage](Depannage.md).
+Si ça plante, commence ici puis enchaîne avec [Depannage](Depannage).
 
 ## Mini sommaire
 - [Configuration officielle](#configuration-officielle)
@@ -69,6 +69,6 @@ R : Ton dossier `mods` ne correspond pas au pack serveur.
 R : Utilise uniquement `<VERSION_JAVA_RECOMMANDEE>`.
 
 ## Liens utiles
-- [Getting-Started](Getting-Started.md)
-- [Depannage](Depannage.md)
-- [Commandes](Commandes.md)
+- [Getting-Started](Getting-Started)
+- [Depannage](Depannage)
+- [Commandes](Commandes)

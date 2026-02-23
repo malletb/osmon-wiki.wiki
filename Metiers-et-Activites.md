@@ -65,6 +65,6 @@ R : Non, mais ils donnent souvent des récompenses uniques.
 R : `<CANAL_CALENDRIER_EVENTS>`.
 
 ## Liens utiles
-- [Progression](Progression.md)
-- [Cobblemon-Guide](Cobblemon-Guide.md)
-- [Economie](Economie.md)
+- [Progression](Progression)
+- [Cobblemon-Guide](Cobblemon-Guide)
+- [Economie](Economie)

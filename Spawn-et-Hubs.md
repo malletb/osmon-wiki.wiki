@@ -51,7 +51,7 @@ Warps exacts à confirmer : `<LISTE_WARPS_OFFICIELLE>`.
 **Exemple : je veux vendre vite des ressources**  
 1. Va à `/warp shops`.  
 2. Cherche la zone “achat serveur”.  
-3. Utilise la méthode indiquée sur [Shops-et-Echanges](Shops-et-Echanges.md).
+3. Utilise la méthode indiquée sur [Shops-et-Echanges](Shops-et-Echanges).
 
 ## FAQ rapide
 **Q : Je me suis déco loin, comment revenir ?**  
@@ -61,9 +61,9 @@ R : `/spawn` ou `/home <nom>`.
 R : Recharge chunks (`F3+A`) ou reconnecte-toi.
 
 **Q : Les warps ont changé ?**  
-R : Vérifie [Changelog](Changelog.md).
+R : Vérifie [Changelog](Changelog).
 
 ## Liens utiles
-- [Commandes](Commandes.md)
-- [Monde-et-Dimensions](Monde-et-Dimensions.md)
-- [Shops-et-Echanges](Shops-et-Echanges.md)
+- [Commandes](Commandes)
+- [Monde-et-Dimensions](Monde-et-Dimensions)
+- [Shops-et-Echanges](Shops-et-Echanges)

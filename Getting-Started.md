@@ -36,7 +36,7 @@ Objectif : te connecter, te stabiliser, et lancer ta progression Cobblemon.
 5. Soigne ton équipe au point de soin du spawn.
 6. Fais ta première capture en zone débutant.
 7. Garde des ressources de base : Poké Balls, nourriture, outils.
-8. Consulte [Progression](Progression.md) pour ton prochain objectif.
+8. Consulte [Progression](Progression) pour ton prochain objectif.
 
 ## Commandes utiles
 | Commande | Usage |
@@ -67,12 +67,12 @@ Objectif : te connecter, te stabiliser, et lancer ta progression Cobblemon.
 R : Fais `/spawn` puis parle au PNJ `<PNJ_STARTER>` ou utilise `<COMMANDE_STARTER>`.
 
 **Q : Je lag au chargement ?**  
-R : Baisse les chunks et lis [Depannage](Depannage.md).
+R : Baisse les chunks et lis [Depannage](Depannage).
 
 **Q : Je peux jouer sans modpack complet ?**  
 R : Non, sauf si le serveur indique une liste minimale `<LISTE_MODS_MINIMALE>`.
 
 ## Liens utiles
-- [Infos-Techniques](Infos-Techniques.md)
-- [Spawn-et-Hubs](Spawn-et-Hubs.md)
-- [Progression](Progression.md)
+- [Infos-Techniques](Infos-Techniques)
+- [Spawn-et-Hubs](Spawn-et-Hubs)
+- [Progression](Progression)

@@ -79,6 +79,6 @@ R : Oui selon `<REGLE_ANNULATION_VENTE>`.
 R : Staff commerce `<ROLE_STAFF_COMMERCE>`.
 
 ## Liens utiles
-- [Economie](Economie.md)
-- [Regles](Regles.md)
-- [Contribuer](Contribuer.md)
+- [Economie](Economie)
+- [Regles](Regles)
+- [Contribuer](Contribuer)

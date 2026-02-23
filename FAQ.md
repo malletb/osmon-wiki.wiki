@@ -5,7 +5,7 @@
 ## Résumé
 Les 20 questions les plus fréquentes des joueurs regroupées ici.  
 Lis cette page avant d’ouvrir un ticket, ça fait gagner du temps à tout le monde.  
-Si ta question n’est pas listée, passe par [Contribuer](Contribuer.md).
+Si ta question n’est pas listée, passe par [Contribuer](Contribuer).
 
 ## Mini sommaire
 - [Compte et connexion](#compte-et-connexion)
@@ -37,7 +37,7 @@ Spawn, station de soin, ou items de soin.
 9. **Il y a des légendaires ?**  
 Oui/non selon `<REGLES_LEGENDAIRES>`.
 10. **Je suis bloqué, je fais quoi ?**  
-Suis [Progression](Progression.md).
+Suis [Progression](Progression).
 
 ## Économie et commerce
 11. **Quelle est la monnaie du serveur ?**  
@@ -45,9 +45,9 @@ Suis [Progression](Progression.md).
 12. **Comment voir mon argent ?**  
 `<COMMANDE_BALANCE>`.
 13. **Comment vendre un item ?**  
-Voir [Shops-et-Echanges](Shops-et-Echanges.md).
+Voir [Shops-et-Echanges](Shops-et-Echanges).
 14. **Y a-t-il des taxes ?**  
-Oui, voir [Economie](Economie.md).
+Oui, voir [Economie](Economie).
 15. **Je me suis fait arnaquer, que faire ?**  
 Preuves + ticket dans `<CANAL_REPORT_TRADE>`.
 
@@ -61,19 +61,19 @@ Augmente RAM et ferme applis lourdes.
 19. **J’ai des micro-lags en jeu.**  
 Baisse chunks/simulation distance.
 20. **Où signaler un bug ?**  
-[Contribuer](Contribuer.md), section bug report.
+[Contribuer](Contribuer), section bug report.
 
 ## FAQ rapide
 **Q : Où sont les annonces importantes ?**  
-R : Discord `<LIEN_DISCORD>` + [Changelog](Changelog.md).
+R : Discord `<LIEN_DISCORD>` + [Changelog](Changelog).
 
 **Q : J’ai oublié une commande.**  
-R : [Commandes](Commandes.md).
+R : [Commandes](Commandes).
 
 **Q : Je veux aider la communauté.**  
-R : [Contribuer](Contribuer.md).
+R : [Contribuer](Contribuer).
 
 ## Liens utiles
-- [Getting-Started](Getting-Started.md)
-- [Depannage](Depannage.md)
-- [Commandes](Commandes.md)
+- [Getting-Started](Getting-Started)
+- [Depannage](Depannage)
+- [Commandes](Commandes)

@@ -77,6 +77,6 @@ R : Oui, mais rejoindre des activités accélère la progression.
 R : Dès que ta team a couverture de types et un plan de combat.
 
 ## Liens utiles
-- [Getting-Started](Getting-Started.md)
-- [Cobblemon-Guide](Cobblemon-Guide.md)
-- [Economie](Economie.md)
+- [Getting-Started](Getting-Started)
+- [Cobblemon-Guide](Cobblemon-Guide)
+- [Economie](Economie)

@@ -75,6 +75,6 @@ R : Voir `<REGLES_LEGENDAIRES>`.
 R : Selon `<REGLE_RESET_STARTER>`.
 
 ## Liens utiles
-- [Progression](Progression.md)
-- [Metiers-et-Activites](Metiers-et-Activites.md)
-- [FAQ](FAQ.md)
+- [Progression](Progression)
+- [Metiers-et-Activites](Metiers-et-Activites)
+- [FAQ](FAQ)

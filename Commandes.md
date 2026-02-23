@@ -60,7 +60,7 @@ Les alias exacts peuvent varier selon plugins/mods serveur.
 `/spawn` puis `/warp nether` (si warp actif).
 
 **Exemple : je veux vendre vite un item**  
-Utilise `<COMMANDE_AH_SELL>` puis vérifie taxes dans [Economie](Economie.md).
+Utilise `<COMMANDE_AH_SELL>` puis vérifie taxes dans [Economie](Economie).
 
 ## FAQ rapide
 **Q : Une commande dit “unknown”.**  
@@ -73,6 +73,6 @@ R : Selon `<LIMITES_HOMES_PAR_GRADE>`.
 R : Peut être désactivé en combat ou en dimension spéciale.
 
 ## Liens utiles
-- [Spawn-et-Hubs](Spawn-et-Hubs.md)
-- [Economie](Economie.md)
-- [Depannage](Depannage.md)
+- [Spawn-et-Hubs](Spawn-et-Hubs)
+- [Economie](Economie)
+- [Depannage](Depannage)

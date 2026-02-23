@@ -88,6 +88,6 @@ R : Probable conflit textures/chunk, vide cache pack et reteste.
 R : Ouvre un ticket complet avec logs.
 
 ## Liens utiles
-- [Infos-Techniques](Infos-Techniques.md)
-- [FAQ](FAQ.md)
-- [Contribuer](Contribuer.md)
+- [Infos-Techniques](Infos-Techniques)
+- [FAQ](FAQ)
+- [Contribuer](Contribuer)

@@ -71,6 +71,6 @@ R : Oui/non selon `<PLAFOND_BALANCE>`.
 R : Selon `<REGLE_MULTI_COMPTE>`, souvent encadré ou interdit.
 
 ## Liens utiles
-- [Shops-et-Echanges](Shops-et-Echanges.md)
-- [Metiers-et-Activites](Metiers-et-Activites.md)
-- [Regles](Regles.md)
+- [Shops-et-Echanges](Shops-et-Echanges)
+- [Metiers-et-Activites](Metiers-et-Activites)
+- [Regles](Regles)
