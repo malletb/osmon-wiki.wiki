@@ -1,6 +1,6 @@
 # Home
 
-> Dernière mise à jour : <DATE>
+> Dernière mise à jour : 23/02/2026
 
 ## Résumé
 Bienvenue sur le wiki officiel du serveur **OsmoN**.  
