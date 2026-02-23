@@ -15,11 +15,11 @@ Tout ce qui dépend de la configuration serveur est indiqué avec des placeholde
 - [Liens utiles](#liens-utiles)
 
 ## Accès rapide
-- IP : `<IP_SERVEUR>`
-- Version Minecraft : `<VERSION>`
-- Loader : `Fabric <VERSION_FABRIC>`
-- Modpack : `<NOM_MODPACK>`
-- Discord : `<LIEN_DISCORD>`
+- IP : `osmoz.dataloot.ai`
+- Version Minecraft : `1.21.1`
+- Loader : `Fabric 0.18.4`
+- Modpack : `Basé sur Cobbleverse`
+- Discord : `[<LIEN_DISCORD>](https://discord.gg/yekqk23a)`
 
 > ✅ Astuce  
 > Mets cette page en favori, c’est ton hub de navigation.
